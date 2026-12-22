@@ -1,0 +1,30 @@
+{
+  "Settings": {
+    "logF_BusinessProcessName": "Framework"
+  },
+  "Constants": {
+    "MaxRetryNumber": 0,
+    "UsedApplication":"Chrome",
+	"AcmeUserCredential":"AcmeEmailUserName",  
+    "FolderPath":"Calculate Client Security Hash",
+    "QueueName":"Calculate Client Security Hash Loader",
+    "AcmeLogInUrl":"https://acme-test.uipath.com/login",
+    "AcmeLogOutUrl":"https://acme-test.uipath.com/work-items?page=7",
+    "AcmeItemsURL":"https://acme-test.uipath.com/work-items/",
+    "Sha1Url":"https://www.sha1-online.com",
+    "intRetryNumbers":3,
+    "intTimeout":10000,
+    "tspRetryInterval":"00:00:05", 
+    "MaxConsecutiveSystemExceptions": 0,
+    "ExScreenshotsFolderPath": "Exceptions_Screenshots",
+    "LogMessage_GetTransactionData": "Processing Transaction Number: ",
+    "LogMessage_GetTransactionDataError": "Error getting transaction data for Transaction Number: ",
+    "LogMessage_Success": "Transaction Successful.",
+    "LogMessage_BusinessRuleException": "Business rule exception.",
+    "LogMessage_ApplicationException": "System exception.",
+    "ExceptionMessage_ConsecutiveErrors": "The maximum number of consecutive system exceptions was reached. ",
+    "RetryNumberGetTransactionItem": 2,
+    "RetryNumberSetTransactionStatus": 2,
+    "ShouldMarkJobAsFaulted": false
+  }
+}
